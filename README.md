@@ -43,10 +43,12 @@ No message recorded? A system voice asks the default question.
 - Anything you keep forgetting — you decide!
 
 ### Important notes
-- ⚠️ **RimbUP is a reminder, not a safety device.** It may not ring on some
-  phones with very aggressive battery management (some Xiaomi, Huawei, Infinix…).
-  Set RimbUP to "Not optimized" in battery settings when asked. Do not rely on
-  it for medication, gas, security or anything truly critical.
+- ⚠️ **RimbUP is a reminder, not a safety device.** On some phones with
+  aggressive battery management (some Xiaomi, Huawei, Infinix…) the alarm
+  may not ring: set RimbUP to "Not optimized" when asked. For things that
+  must not slip — medication, gas, security — let RimbUP carry the reminder,
+  but keep a second line of defence (the pill box, a calendar entry, another
+  alarm): if the phone stays silent, it should never be the only net.
 - 🎤 The optional voice answer ("Yes" / "No") is handled by the device's
   speech recognition service (typically Google's). RimbUP itself transmits
   nothing; consult your device provider for how that service handles audio.
@@ -91,9 +93,11 @@ fatta. Nessun messaggio registrato? Una voce di sistema fa la domanda predefinit
 ### Note importanti
 - ⚠️ **RimbUP è un promemoria, non un dispositivo di sicurezza.** Su alcuni
   telefoni con gestione batteria molto aggressiva (alcuni Xiaomi, Huawei,
-  Infinix…) l'allarme potrebbe non suonare. Imposta RimbUP su "Non ottimizzare"
-  nelle impostazioni batteria quando richiesto. Non affidargli farmaci, gas,
-  sicurezza o altro di veramente critico.
+  Infinix…) l'allarme potrebbe non suonare: imposta RimbUP su "Non ottimizzare"
+  quando richiesto. Per ciò che davvero non può sfuggirti — farmaci, gas,
+  sicurezza — affida a RimbUP il promemoria, ma tieni sempre un secondo
+  controllo (la confezione, un'agenda, un secondo orario): se il telefono
+  non suona, non deve essere l'unica rete.
 - 🎤 La risposta vocale opzionale ("Sì" / "No") è gestita dal servizio di
   riconoscimento vocale del dispositivo (tipicamente Google). RimbUP non
   trasmette nulla; per il trattamento dell'audio vale l'informativa del
