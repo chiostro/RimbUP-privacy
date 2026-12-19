@@ -51,7 +51,7 @@ l'app, tutti i dati vengono eliminati definitivamente.
   durante l'allarme, finché non rispondi.
 - **Riavvio (RECEIVE_BOOT_COMPLETED):** per ripristinare i promemoria
   dopo il riavvio del telefono.
-- **Esistenza ottimizzazione batteria (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS):**
+- **Richiesta esenzione ottimizzazione batteria (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS):**
   per chiederti di escludere RimbUP dal risparmio energetico, perché le
   sveglie suonino puntuali a schermo spento. Puoi rifiutare o revocare
   questa esenzione in qualsiasi momento.
